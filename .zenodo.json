@@ -1,0 +1,16 @@
+{
+  "title": "Denominators and Parity of Higher-Dimensional Dedekind Sums over Multiplicative Subgroups (Lean 4)",
+  "description": "Standalone pure Lean 4 (v4.36.0) resolution of Louboutin's BKMS 2019 (p. 816 / hal-02111805) open problem on exact denominators and parity of higher-dimensional Zagier Dedekind sums over multiplicative subgroups (FORM-21113)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
